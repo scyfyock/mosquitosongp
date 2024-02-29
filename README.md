@@ -29,7 +29,7 @@ pip install tensorflow==2.4.0
 
 ## How to run
 To test the model performance. You can easily do it by following these steps.
-1.	Download the mosquito and environmental noise recordings from this [link] (It will be available after acceptance of the manuscript for publication).
+1.	Download the mosquito and environmental noise recordings from this [link](https://drive.google.com/drive/folders/1jvRfJ4X3UKtyV8regcHRgZLuzwPQWW6N?usp=sharing).
 1.	Place mosquito recordings to `./data/mosquito_recordings`. 
 1.	Place environmental noise recordings to `./data/environmental_noise_recordings`. 
 1.	Download the trained classification models from this [link](https://drive.google.com/drive/folders/1TfLHtHpVAfus6msjiDjgdeQHT9m3gnX7?usp=sharing).
