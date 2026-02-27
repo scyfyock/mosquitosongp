@@ -39,7 +39,21 @@ To test the model performance. You can easily do it by following these steps.
 After the jupyter notebook file finished, the classification results will be generated as .xlsx file in `classification_results` folder. The results include per-class and average precision, recall, and F1-score. There are result from each round of 10-fold end as _raw file and average result end as _avg.
 
 ## Citation
-TBD
+```bibtex
+@article{mosquitosongp2024,
+    doi = {10.1371/journal.pone.0310121},
+    author = {Supratak, Akara AND Haddawy, Peter AND Yin, Myat Su AND Ziemer, Tim AND Siritanakorn, Worameth AND Assawavinijkulchai, Kanpitcha AND Chiamsakul, Kanrawee AND Chantanalertvilai, Tharit AND Suchalermkul, Wish AND Sa-ngamuang, Chaitawat AND Sriwichai, Patchara},
+    journal = {PLOS ONE},
+    publisher = {Public Library of Science},
+    title = {MosquitoSong+: A noise-robust deep learning model for mosquito classification from wingbeat sounds},
+    year = {2024},
+    month = {10},
+    volume = {19},
+    url = {https://doi.org/10.1371/journal.pone.0310121},
+    pages = {1-24},
+    number = {10},
+}
+```
 
 ## Licence
 
